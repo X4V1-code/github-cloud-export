@@ -10,7 +10,7 @@
   "author": "Xavi",
   "license": "MIT",
   "devDependencies": {
-    "electron": "^38.1.0"
+    "electron": "^40.0.0"
   },
   "dependencies": {
     "archiver": "^6.0.1",
